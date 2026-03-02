@@ -1,0 +1,23 @@
+# Virtual environment
+myenv/
+venv/
+
+# IDE files
+.idea/
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Large audio files
+*.wav
+*.mp3
+
+# Model files
+*.pkl
+*.h5
+data/
